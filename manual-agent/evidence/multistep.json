@@ -1,0 +1,40 @@
+{
+  "mode": "scripted_offline",
+  "goal": "Перерахуй 100 г рису з 2 на 4 порції.",
+  "stop_reason": "finish",
+  "steps": 3,
+  "simulated_llm_calls": 3,
+  "final_answer": "На 4 порції потрібно 200 г рису.",
+  "trace": [
+    {
+      "step": 1,
+      "action": "lookup_recipe",
+      "arguments": {
+        "name": "rice"
+      },
+      "decision_summary": "Потрібна основа для рису.",
+      "observation": "rice: Рис промивають і варять або готують під кришкою з водою до м’якості. Готовий рис можна поєднати з овочами, соусом чи іншими приготовленими продуктами. Способи: boiling, simmering. Джерело: https://www.bbcgoodfood.com/recipes/steamed-white-rice",
+      "seconds": 0.0
+    },
+    {
+      "step": 2,
+      "action": "scale_ingredients",
+      "arguments": {
+        "recipe_json": "{\"base_servings\": 2, \"target_servings\": 4, \"ingredients\": [{\"name\": \"рис\", \"quantity\": 100, \"unit\": \"г\"}]}"
+      },
+      "decision_summary": "Потрібно перерахувати порції.",
+      "observation": "{\"servings\": 4, \"ingredients\": [{\"name\": \"рис\", \"quantity\": 200.0, \"unit\": \"г\"}]}",
+      "seconds": 0.0
+    },
+    {
+      "step": 3,
+      "action": "finish",
+      "arguments": {
+        "answer": "На 4 порції потрібно 200 г рису."
+      },
+      "decision_summary": "Перерахунок завершено.",
+      "observation": null,
+      "seconds": 0.0
+    }
+  ]
+}

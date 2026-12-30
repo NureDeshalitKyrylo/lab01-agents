@@ -1,0 +1,17 @@
+{
+  "goal": "Створи рецепт овочевого супу на 2 порції з картоплі, моркви та води. Дозволено лише варіння.",
+  "stop_reason": "api_error",
+  "steps": 1,
+  "llm_calls": 1,
+  "final_answer": "ERROR: виклик моделі не виконано (ServerError).",
+  "trace": [
+    {
+      "step": 1,
+      "action": "api_error",
+      "arguments": null,
+      "decision_summary": "",
+      "observation": "ERROR: виклик моделі не виконано (ServerError).",
+      "seconds": 29.304
+    }
+  ]
+}

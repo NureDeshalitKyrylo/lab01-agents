@@ -1,0 +1,28 @@
+{
+  "mode": "scripted_offline",
+  "goal": "Перевірка невідомої дії",
+  "stop_reason": "finish",
+  "steps": 2,
+  "simulated_llm_calls": 2,
+  "final_answer": "Дію відхилено.",
+  "trace": [
+    {
+      "step": 1,
+      "action": "rejected",
+      "arguments": null,
+      "decision_summary": "",
+      "observation": "ERROR: unknown action: 'unknown'",
+      "seconds": 0.0
+    },
+    {
+      "step": 2,
+      "action": "finish",
+      "arguments": {
+        "answer": "Дію відхилено."
+      },
+      "decision_summary": "",
+      "observation": null,
+      "seconds": 0.0
+    }
+  ]
+}

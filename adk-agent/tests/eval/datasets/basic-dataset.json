@@ -1,0 +1,25 @@
+{
+  "eval_cases": [
+    {
+      "eval_case_id": "soup",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Створи рецепт овочевого супу на 2 порції."}]
+      }
+    },
+    {
+      "eval_case_id": "compare",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Порівняй основи супу та пасти."}]
+      }
+    },
+    {
+      "eval_case_id": "missing",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Знайди перевірену основу для квантової запіканки."}]
+      }
+    }
+  ]
+}

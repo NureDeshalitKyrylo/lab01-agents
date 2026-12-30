@@ -1,0 +1,40 @@
+{
+  "mode": "scripted_offline",
+  "goal": "Перевірка ліміту",
+  "stop_reason": "max_steps",
+  "steps": 3,
+  "simulated_llm_calls": 3,
+  "final_answer": "Агент зупинився через ліміт max_steps.",
+  "trace": [
+    {
+      "step": 1,
+      "action": "lookup_recipe",
+      "arguments": {
+        "name": "soup"
+      },
+      "decision_summary": "",
+      "observation": "soup: Суп готують у рідині з овочів та інших інгредієнтів, які варять до м’якості. За бажанням частину або всі овочі можна подрібнити для супу-пюре. Способи: boiling, simmering. Джерело: https://www.bbcgoodfood.com/recipes/1094667/italian-vegetable-soup",
+      "seconds": 0.0
+    },
+    {
+      "step": 2,
+      "action": "lookup_recipe",
+      "arguments": {
+        "name": "soup"
+      },
+      "decision_summary": "",
+      "observation": "soup: Суп готують у рідині з овочів та інших інгредієнтів, які варять до м’якості. За бажанням частину або всі овочі можна подрібнити для супу-пюре. Способи: boiling, simmering. Джерело: https://www.bbcgoodfood.com/recipes/1094667/italian-vegetable-soup",
+      "seconds": 0.0
+    },
+    {
+      "step": 3,
+      "action": "lookup_recipe",
+      "arguments": {
+        "name": "soup"
+      },
+      "decision_summary": "",
+      "observation": "soup: Суп готують у рідині з овочів та інших інгредієнтів, які варять до м’якості. За бажанням частину або всі овочі можна подрібнити для супу-пюре. Способи: boiling, simmering. Джерело: https://www.bbcgoodfood.com/recipes/1094667/italian-vegetable-soup",
+      "seconds": 0.0
+    }
+  ]
+}

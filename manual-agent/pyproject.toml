@@ -1,0 +1,16 @@
+[project]
+name = "manual-recipe-agent"
+version = "1.0.0"
+description = "Власний цикл агента для створення рецептів"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "google-genai>=1.0",
+    "python-dotenv>=1.0",
+]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
